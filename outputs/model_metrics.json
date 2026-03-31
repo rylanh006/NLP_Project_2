@@ -1,0 +1,360 @@
+{
+  "stars_model": {
+    "accuracy": 0.5692,
+    "report": {
+      "1": {
+        "precision": 0.5,
+        "recall": 0.6190476190476191,
+        "f1-score": 0.5531914893617021,
+        "support": 21.0
+      },
+      "2": {
+        "precision": 0.3333333333333333,
+        "recall": 0.23529411764705882,
+        "f1-score": 0.27586206896551724,
+        "support": 17.0
+      },
+      "3": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 25.0
+      },
+      "4": {
+        "precision": 0.36363636363636365,
+        "recall": 0.27586206896551724,
+        "f1-score": 0.3137254901960784,
+        "support": 29.0
+      },
+      "5": {
+        "precision": 0.5333333333333333,
+        "recall": 0.631578947368421,
+        "f1-score": 0.5783132530120482,
+        "support": 38.0
+      },
+      "accuracy": 0.5692307692307692,
+      "macro avg": {
+        "precision": 0.546060606060606,
+        "recall": 0.5523565506057233,
+        "f1-score": 0.5442184603070692,
+        "support": 130.0
+      },
+      "weighted avg": {
+        "precision": 0.5536829836829836,
+        "recall": 0.5692307692307692,
+        "f1-score": 0.5567739944550281,
+        "support": 130.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        13,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        13,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        25,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        21
+      ],
+      [
+        0,
+        0,
+        0,
+        14,
+        24
+      ]
+    ]
+  },
+  "sentiment_model": {
+    "accuracy": 0.9923,
+    "report": {
+      "negative": {
+        "precision": 1.0,
+        "recall": 0.9743589743589743,
+        "f1-score": 0.987012987012987,
+        "support": 39.0
+      },
+      "neutral": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 25.0
+      },
+      "positive": {
+        "precision": 0.9850746268656716,
+        "recall": 1.0,
+        "f1-score": 0.9924812030075187,
+        "support": 66.0
+      },
+      "accuracy": 0.9923076923076923,
+      "macro avg": {
+        "precision": 0.9950248756218905,
+        "recall": 0.9914529914529915,
+        "f1-score": 0.9931647300068353,
+        "support": 130.0
+      },
+      "weighted avg": {
+        "precision": 0.9924225028702641,
+        "recall": 0.9923076923076923,
+        "f1-score": 0.9922866607077133,
+        "support": 130.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        38,
+        0,
+        1
+      ],
+      [
+        0,
+        25,
+        0
+      ],
+      [
+        0,
+        0,
+        66
+      ]
+    ]
+  },
+  "subject_model": {
+    "accuracy": 1.0,
+    "report": {
+      "Cancellation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "Claims Processing": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "Coverage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "Customer Service": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 22.0
+      },
+      "Enrollment": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "Pricing": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 130.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 130.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        24,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        20,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        24,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        22,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        20,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ]
+    ]
+  },
+  "top_features": {
+    "stars_model": {
+      "1": [
+        "disappointed company",
+        "company",
+        "disappointed",
+        "frustrating",
+        "experience frustrating",
+        "confusing",
+        "process confusing",
+        "confusing experience",
+        "cancel",
+        "took long"
+      ],
+      "2": [
+        "frustrating",
+        "experience frustrating",
+        "disappointed company",
+        "disappointed",
+        "company",
+        "forever",
+        "limited recommend",
+        "recommend",
+        "rude",
+        "support rude"
+      ],
+      "3": [
+        "fine",
+        "fine end",
+        "end",
+        "terrible",
+        "amazing terrible",
+        "amazing",
+        "good bad",
+        "bad parts",
+        "parts",
+        "bad"
+      ]
+    },
+    "sentiment_model": {
+      "negative": [
+        "frustrating",
+        "experience frustrating",
+        "disappointed",
+        "company",
+        "disappointed company",
+        "recommend",
+        "forever",
+        "process confusing",
+        "confusing",
+        "cancel"
+      ],
+      "neutral": [
+        "fine",
+        "end",
+        "fine end",
+        "amazing",
+        "terrible",
+        "amazing terrible",
+        "parts",
+        "good bad",
+        "bad",
+        "bad parts"
+      ],
+      "positive": [
+        "plan",
+        "recommend plan",
+        "satisfied",
+        "overall satisfied",
+        "overall",
+        "experience felt",
+        "felt reliable",
+        "felt",
+        "reliable",
+        "easy"
+      ]
+    },
+    "subject_model": {
+      "Cancellation": [
+        "cancellation",
+        "review cancellation",
+        "cancel",
+        "cancellation easy",
+        "process",
+        "stopped plan",
+        "review stopped",
+        "problem",
+        "stopped",
+        "plan problem"
+      ],
+      "Claims Processing": [
+        "review claims",
+        "claims",
+        "claim",
+        "reimbursement",
+        "review claim",
+        "claims process",
+        "fast",
+        "fast reimbursement",
+        "review fast",
+        "processed"
+      ],
+      "Coverage": [
+        "coverage",
+        "review coverage",
+        "network",
+        "review benefits",
+        "benefits",
+        "covered",
+        "review network",
+        "broad network",
+        "broad",
+        "review broad"
+      ]
+    }
+  }
+}

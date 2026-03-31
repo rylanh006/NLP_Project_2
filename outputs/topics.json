@@ -1,0 +1,92 @@
+[
+  {
+    "topic_id": 0,
+    "top_words": [
+      "review",
+      "amazing",
+      "terrible",
+      "fine",
+      "end",
+      "experience",
+      "enrollment",
+      "reliable",
+      "felt",
+      "bluecross"
+    ]
+  },
+  {
+    "topic_id": 1,
+    "top_words": [
+      "review",
+      "cancellation",
+      "company",
+      "disappointed",
+      "recommend",
+      "process",
+      "satisfied",
+      "overall",
+      "bluecross",
+      "plan"
+    ]
+  },
+  {
+    "topic_id": 2,
+    "top_words": [
+      "review",
+      "service",
+      "customer",
+      "experience",
+      "support",
+      "slow",
+      "recommend",
+      "reliable",
+      "felt",
+      "plan"
+    ]
+  },
+  {
+    "topic_id": 3,
+    "top_words": [
+      "review",
+      "experience",
+      "coverage",
+      "felt",
+      "reliable",
+      "mutuelleplus",
+      "price",
+      "recommend",
+      "cigna",
+      "excellent"
+    ]
+  },
+  {
+    "topic_id": 4,
+    "top_words": [
+      "review",
+      "took",
+      "parts",
+      "bad",
+      "reimbursement",
+      "good",
+      "time",
+      "aetna",
+      "claim",
+      "bluecross"
+    ]
+  },
+  {
+    "topic_id": 5,
+    "top_words": [
+      "review",
+      "plan",
+      "recommend",
+      "satisfied",
+      "overall",
+      "covered",
+      "healthfirst",
+      "quickly",
+      "value",
+      "great"
+    ]
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "rows": 650,
+  "columns": [
+    "review_id",
+    "insurer",
+    "review_text",
+    "stars",
+    "subject",
+    "sentiment",
+    "language_hint",
+    "clean_text",
+    "translated_text",
+    "corrected_text",
+    "char_count",
+    "word_count"
+  ],
+  "missing_values": {
+    "review_id": 0,
+    "insurer": 0,
+    "review_text": 0,
+    "stars": 0,
+    "subject": 0,
+    "sentiment": 0,
+    "language_hint": 0,
+    "clean_text": 0,
+    "translated_text": 0,
+    "corrected_text": 0,
+    "char_count": 0,
+    "word_count": 0
+  },
+  "avg_review_length_words": 11.28,
+  "top_unigrams": [
+    [
+      "review",
+      650
+    ],
+    [
+      "recommend",
+      176
+    ],
+    [
+      "experience",
+      171
+    ],
+    [
+      "plan",
+      138
+    ],
+    [
+      "bluecross",
+      124
+    ],
+    [
+      "mutuelleplus",
+      117
+    ],
+    [
+      "overall",
+      117
+    ],
+    [
+      "satisfied",
+      110
+    ],
+    [
+      "healthfirst",
+      109
+    ],
+    [
+      "unitedcare",
+      104
+    ],
+    [
+      "felt",
+      103
+    ],
+    [
+      "reliable",
+      103
+    ],
+    [
+      "cancellation",
+      101
+    ],
+    [
+      "aetna",
+      99
+    ],
+    [
+      "cigna",
+      97
+    ]
+  ],
+  "top_bigrams": [
+    [
+      "bluecross review",
+      124
+    ],
+    [
+      "recommend plan",
+      120
+    ],
+    [
+      "mutuelleplus review",
+      117
+    ],
+    [
+      "overall satisfied",
+      110
+    ],
+    [
+      "healthfirst review",
+      109
+    ],
+    [
+      "unitedcare review",
+      104
+    ],
+    [
+      "experience felt",
+      103
+    ],
+    [
+      "felt reliable",
+      103
+    ],
+    [
+      "aetna review",
+      99
+    ],
+    [
+      "cigna review",
+      97
+    ],
+    [
+      "disappointed company",
+      70
+    ],
+    [
+      "experience frustrating",
+      68
+    ],
+    [
+      "customer service",
+      57
+    ],
+    [
+      "review claims",
+      49
+    ],
+    [
+      "fine end",
+      43
+    ]
+  ],
+  "insurer_counts": {
+    "BlueCross": 124,
+    "MutuellePlus": 117,
+    "HealthFirst": 109,
+    "UnitedCare": 104,
+    "Aetna": 99,
+    "Cigna": 97
+  }
+}

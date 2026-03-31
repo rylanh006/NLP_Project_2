@@ -1,0 +1,651 @@
+review_id,insurer,review_text,stars,subject,sentiment,language_hint
+1,HealthFirst,HealthFirst review: enrollment was easy. I would recommend this plan.,5,Enrollment,positive,en
+2,BlueCross,BlueCross review: great value. I would recommend this plan. Le prix est trop élevé.,5,Pricing,positive,mixed
+3,Aetna,Aetna review: great value. I would recommend this plan.,4,Pricing,positive,en
+4,HealthFirst,HealthFirst review: great value. I would recommend this plan.,4,Pricing,positive,en
+5,UnitedCare,"UnitedCare review: enrollment was okay. Nothing amazing, nothing terrible.",3,Enrollment,neutral,en
+6,UnitedCare,UnitedCare review: many things were not covered. The experience was frustrating.,1,Coverage,negative,en
+7,BlueCross,BlueCross review: claims process was frustrating. I am disappointed with this company.,1,Claims Processing,negative,en
+8,HealthFirst,HealthFirst review: agent fixed everything quickly. Overall I am satisfied.,4,Customer Service,positive,en
+9,Cigna,Cigna review: benefits were unclear. The experience was frustrating.,1,Coverage,negative,en
+10,HealthFirst,HealthFirst review: price keeps going up. The experience was frustrating.,1,Pricing,negative,en
+11,UnitedCare,UnitedCare review: billing continued after cancellation. The experience was frustrating.,1,Cancellation,negative,en
+12,Aetna,Aetna review: claim was processed quickly. Overall I am satisfied.,5,Claims Processing,positive,en
+13,Cigna,Cigna review: excellent premium level. Overall I am satisfied.,5,Pricing,positive,en
+14,HealthFirst,HealthFirst review: paperwork was a mess. I would not recommend this.,1,Enrollment,negative,en
+15,BlueCross,BlueCross review: broad network. Overall I am satisfied. La couverture est correcte.,5,Coverage,positive,en
+16,Cigna,Cigna review: support was decent. It was fine in the end.,3,Customer Service,neutral,en
+17,HealthFirst,HealthFirst review: very smooth signup. I would recommend this plan. L'inscription était simple.,4,Enrollment,positive,mixed
+18,HealthFirst,HealthFirst review: they made it very hard to cancel. The experience was frustrating. La résiliation a été compliquée.,2,Cancellation,negative,mixed
+19,UnitedCare,"UnitedCare review: claims process was average. Nothing amazing, nothing terrible.",3,Claims Processing,neutral,en
+20,MutuellePlus,MutuellePlus review: cancel process was confusing. The experience was frustrating. La résiliation a été compliquée.,1,Cancellation,negative,mixed
+21,BlueCross,BlueCross review: cancellation worked but took time. There were good and bad parts. La résiliation a été compliquée.,3,Cancellation,neutral,mixed
+22,Aetna,Aetna review: claims took too long. I am disappointed with this company.,1,Claims Processing,negative,en
+23,UnitedCare,UnitedCare review: excellent premium level. I would recommend this plan.,5,Pricing,positive,en
+24,Aetna,Aetna review: claims process was average. It was fine in the end.,3,Claims Processing,neutral,en
+25,MutuellePlus,MutuellePlus review: hidden fees. The experience was frustrating.,2,Pricing,negative,en
+26,UnitedCare,UnitedCare review: benefits are very good. I would recommend this plan.,5,Coverage,positive,en
+27,MutuellePlus,MutuellePlus review: claim was denied. I am disappointed with this company.,2,Claims Processing,negative,en
+28,BlueCross,"BlueCross review: benefits are average. Nothing amazing, nothing terrible.",3,Coverage,neutral,en
+29,HealthFirst,HealthFirst review: broad network. I would recommend this plan.,5,Coverage,positive,en
+30,Cigna,Cigna review: excellent premium level. Overall I am satisfied.,5,Pricing,positive,en
+31,MutuellePlus,MutuellePlus review: sign up was manageable. It was fine in the end. L'inscription était simple.,3,Enrollment,neutral,mixed
+32,BlueCross,BlueCross review: I waited forever on the phone. I am disappointed with this company.,2,Customer Service,negative,en
+33,MutuellePlus,"MutuellePlus review: cancellation worked but took time. Nothing amazing, nothing terrible.",3,Cancellation,neutral,en
+34,BlueCross,"BlueCross review: network is fine. Nothing amazing, nothing terrible.",3,Coverage,neutral,en
+35,HealthFirst,HealthFirst review: process was average. There were good and bad parts. La résiliation a été compliquée.,3,Cancellation,neutral,mixed
+36,UnitedCare,UnitedCare review: benefits were unclear. I am disappointed with this company.,1,Coverage,negative,en
+37,Cigna,Cigna review: support team was very helpful. This experience felt reliable. Le service client a été lent.,4,Customer Service,positive,mixed
+38,UnitedCare,UnitedCare review: very simple cancellation process. I would recommend this plan.,4,Cancellation,positive,en
+39,BlueCross,BlueCross review: network was too small. I am disappointed with this company.,1,Coverage,negative,en
+40,BlueCross,"BlueCross review: claims process was average. Nothing amazing, nothing terrible.",3,Claims Processing,neutral,en
+41,UnitedCare,UnitedCare review: claims took too long. I am disappointed with this company.,2,Claims Processing,negative,en
+42,BlueCross,BlueCross review: broad network. I would recommend this plan.,4,Coverage,positive,en
+43,MutuellePlus,MutuellePlus review: claims process was frustrating. I would not recommend this.,1,Claims Processing,negative,en
+44,Aetna,Aetna review: website kept failing during enrollment. I am disappointed with this company.,1,Enrollment,negative,en
+45,UnitedCare,UnitedCare review: claims were simple and smooth. Overall I am satisfied.,4,Claims Processing,positive,en
+46,MutuellePlus,MutuellePlus review: claims were simple and smooth. This experience felt reliable. Le remboursement a pris du temps.,5,Claims Processing,positive,en
+47,Cigna,"Cigna review: price is okay. Nothing amazing, nothing terrible. Le prix est trop élevé.",3,Pricing,neutral,mixed
+48,Aetna,"Aetna review: cancellation worked but took time. Nothing amazing, nothing terrible.",3,Cancellation,neutral,en
+49,HealthFirst,HealthFirst review: very smooth signup. This experience felt reliable.,5,Enrollment,positive,en
+50,BlueCross,BlueCross review: broad network. This experience felt reliable.,5,Coverage,positive,en
+51,Cigna,Cigna review: custmer service never answered. I am disappointed with this company.,2,Customer Service,negative,en
+52,Aetna,Aetna review: custmoer sevrice solved it eventually. It was fine in the end.,3,Customer Service,neutral,en
+53,BlueCross,BlueCross review: too expensive. I would not recommend this. Le prix est trop élevé.,1,Pricing,negative,mixed
+54,BlueCross,BlueCross review: benefits were unclear. I am disappointed with this company. La couverture est correcte.,2,Coverage,negative,en
+55,MutuellePlus,MutuellePlus review: claims were simple and smooth. I would recommend this plan.,4,Claims Processing,positive,en
+56,Aetna,Aetna review: benefits are average. There were good and bad parts.,3,Coverage,neutral,en
+57,BlueCross,BlueCross review: great value. Overall I am satisfied. Le prix est trop élevé.,4,Pricing,positive,mixed
+58,Cigna,Cigna review: claims were okay. There were good and bad parts.,3,Claims Processing,neutral,en
+59,Cigna,Cigna review: great value. I would recommend this plan.,5,Pricing,positive,en
+60,Cigna,Cigna review: very efficient claim handling. This experience felt reliable.,5,Claims Processing,positive,en
+61,Aetna,Aetna review: great value. I would recommend this plan.,5,Pricing,positive,en
+62,BlueCross,BlueCross review: almost everything I needed was covered. I would recommend this plan.,4,Coverage,positive,en
+63,HealthFirst,HealthFirst review: agent fixed everything quickly. This experience felt reliable.,4,Customer Service,positive,en
+64,BlueCross,BlueCross review: stopped the plan with no problem. Overall I am satisfied. La résiliation a été compliquée.,5,Cancellation,positive,mixed
+65,Cigna,Cigna review: stopped the plan with no problem. I would recommend this plan.,5,Cancellation,positive,en
+66,MutuellePlus,MutuellePlus review: support team was very helpful. This experience felt reliable.,5,Customer Service,positive,en
+67,Aetna,Aetna review: network was too small. The experience was frustrating.,2,Coverage,negative,en
+68,Cigna,Cigna review: very affordable. Overall I am satisfied.,5,Pricing,positive,en
+69,UnitedCare,UnitedCare review: cost is average. There were good and bad parts. Le prix est trop élevé.,3,Pricing,neutral,mixed
+70,UnitedCare,UnitedCare review: too expensive. The experience was frustrating.,1,Pricing,negative,en
+71,UnitedCare,UnitedCare review: many things were not covered. I am disappointed with this company.,1,Coverage,negative,en
+72,HealthFirst,HealthFirst review: very smooth signup. Overall I am satisfied.,5,Enrollment,positive,en
+73,MutuellePlus,MutuellePlus review: very affordable. This experience felt reliable.,5,Pricing,positive,en
+74,UnitedCare,UnitedCare review: very affordable. I would recommend this plan. Le prix est trop élevé.,5,Pricing,positive,mixed
+75,HealthFirst,HealthFirst review: easy onboarding process. This experience felt reliable. L'inscription était simple.,5,Enrollment,positive,mixed
+76,HealthFirst,HealthFirst review: claims were simple and smooth. I would recommend this plan.,4,Claims Processing,positive,en
+77,Aetna,Aetna review: claim was processed quickly. This experience felt reliable.,5,Claims Processing,positive,en
+78,BlueCross,BlueCross review: very affordable. I would recommend this plan.,5,Pricing,positive,en
+79,Aetna,Aetna review: friendly and responsive support. This experience felt reliable.,5,Customer Service,positive,en
+80,UnitedCare,UnitedCare review: they made it very hard to cancel. The experience was frustrating.,2,Cancellation,negative,en
+81,BlueCross,BlueCross review: enrollment was easy. Overall I am satisfied.,4,Enrollment,positive,en
+82,BlueCross,BlueCross review: cancel process was confusing. The experience was frustrating.,1,Cancellation,negative,en
+83,Aetna,Aetna review: service was okay overall. There were good and bad parts.,3,Customer Service,neutral,en
+84,Aetna,Aetna review: premium increased again. The experience was frustrating.,2,Pricing,negative,en
+85,Aetna,Aetna review: many things were not covered. I am disappointed with this company.,1,Coverage,negative,en
+86,MutuellePlus,MutuellePlus review: benefits are very good. I would recommend this plan.,4,Coverage,positive,en
+87,BlueCross,BlueCross review: support was decent. It was fine in the end.,3,Customer Service,neutral,en
+88,Cigna,Cigna review: cancel process was confusing. The experience was frustrating. La résiliation a été compliquée.,1,Cancellation,negative,mixed
+89,Aetna,Aetna review: very smooth signup. This experience felt reliable.,5,Enrollment,positive,en
+90,HealthFirst,HealthFirst review: enrollment process was confusing. The experience was frustrating.,1,Enrollment,negative,en
+91,MutuellePlus,MutuellePlus review: paperwork was a mess. I am disappointed with this company.,1,Enrollment,negative,en
+92,BlueCross,BlueCross review: agent fixed everything quickly. Overall I am satisfied.,4,Customer Service,positive,en
+93,MutuellePlus,MutuellePlus review: claim was processed quickly. I would recommend this plan.,4,Claims Processing,positive,en
+94,Cigna,Cigna review: almost everything I needed was covered. I would recommend this plan. La couverture est correcte.,4,Coverage,positive,en
+95,Cigna,"Cigna review: custmoer sevrice solved it eventually. Nothing amazing, nothing terrible.",3,Customer Service,neutral,en
+96,HealthFirst,HealthFirst review: cancel process was confusing. I would not recommend this. La résiliation a été compliquée.,2,Cancellation,negative,mixed
+97,HealthFirst,HealthFirst review: broad network. Overall I am satisfied.,4,Coverage,positive,en
+98,Aetna,Aetna review: claims took too long. The experience was frustrating.,2,Claims Processing,negative,en
+99,UnitedCare,UnitedCare review: sign up took forever. I would not recommend this.,2,Enrollment,negative,en
+100,HealthFirst,HealthFirst review: stopped the plan with no problem. Overall I am satisfied.,4,Cancellation,positive,en
+101,UnitedCare,UnitedCare review: sign up took forever. I would not recommend this.,1,Enrollment,negative,en
+102,Cigna,Cigna review: cancellation worked but took time. There were good and bad parts.,3,Cancellation,neutral,en
+103,HealthFirst,HealthFirst review: custmer sevrice was excellent. I would recommend this plan.,5,Customer Service,positive,en
+104,Aetna,Aetna review: support was rude. I would not recommend this.,2,Customer Service,negative,en
+105,MutuellePlus,MutuellePlus review: great value. This experience felt reliable.,5,Pricing,positive,en
+106,Aetna,Aetna review: benefits are very good. I would recommend this plan.,4,Coverage,positive,en
+107,Aetna,Aetna review: custmer sevrice was excellent. I would recommend this plan.,4,Customer Service,positive,en
+108,BlueCross,BlueCross review: coverage is acceptable. There were good and bad parts.,3,Coverage,neutral,en
+109,MutuellePlus,MutuellePlus review: very smooth signup. Overall I am satisfied.,5,Enrollment,positive,en
+110,MutuellePlus,MutuellePlus review: great value. I would recommend this plan.,5,Pricing,positive,en
+111,Cigna,"Cigna review: cancellation worked but took time. Nothing amazing, nothing terrible.",3,Cancellation,neutral,en
+112,MutuellePlus,MutuellePlus review: good price for the coverage. This experience felt reliable. Le prix est trop élevé.,5,Pricing,positive,mixed
+113,UnitedCare,UnitedCare review: enrollment was easy. I would recommend this plan.,5,Enrollment,positive,en
+114,BlueCross,BlueCross review: network was too small. The experience was frustrating.,2,Coverage,negative,en
+115,HealthFirst,HealthFirst review: almost everything I needed was covered. This experience felt reliable. La couverture est correcte.,5,Coverage,positive,en
+116,Aetna,Aetna review: support was rude. The experience was frustrating. Le service client a été lent.,1,Customer Service,negative,mixed
+117,MutuellePlus,MutuellePlus review: customer servce was excellent. I would recommend this plan.,4,Customer Service,positive,en
+118,MutuellePlus,MutuellePlus review: stopped the plan with no problem. I would recommend this plan.,5,Cancellation,positive,en
+119,HealthFirst,HealthFirst review: very smooth signup. I would recommend this plan.,5,Enrollment,positive,en
+120,Aetna,Aetna review: setup took some time but worked. There were good and bad parts.,3,Enrollment,neutral,en
+121,HealthFirst,HealthFirst review: enrollment was easy. I would recommend this plan.,5,Enrollment,positive,en
+122,BlueCross,BlueCross review: claims were simple and smooth. Overall I am satisfied. Le remboursement a pris du temps.,5,Claims Processing,positive,en
+123,MutuellePlus,MutuellePlus review: support was decent. It was fine in the end. Le service client a été lent.,3,Customer Service,neutral,mixed
+124,MutuellePlus,MutuellePlus review: premium increased again. The experience was frustrating.,2,Pricing,negative,en
+125,MutuellePlus,MutuellePlus review: reimbursement never arrived. The experience was frustrating.,1,Claims Processing,negative,en
+126,MutuellePlus,MutuellePlus review: claim was processed quickly. I would recommend this plan.,5,Claims Processing,positive,en
+127,HealthFirst,HealthFirst review: agent fixed everything quickly. Overall I am satisfied.,5,Customer Service,positive,en
+128,MutuellePlus,MutuellePlus review: network was too small. I am disappointed with this company.,1,Coverage,negative,en
+129,UnitedCare,"UnitedCare review: enrollment was okay. Nothing amazing, nothing terrible.",3,Enrollment,neutral,en
+130,MutuellePlus,MutuellePlus review: coverage is acceptable. It was fine in the end.,3,Coverage,neutral,en
+131,Aetna,Aetna review: agent fixed everything quickly. This experience felt reliable. Le service client a été lent.,5,Customer Service,positive,mixed
+132,HealthFirst,HealthFirst review: support team was very helpful. I would recommend this plan.,5,Customer Service,positive,en
+133,UnitedCare,UnitedCare review: cancellation was impossible. The experience was frustrating.,2,Cancellation,negative,en
+134,Cigna,Cigna review: sign up took forever. The experience was frustrating.,2,Enrollment,negative,en
+135,UnitedCare,UnitedCare review: many things were not covered. The experience was frustrating.,2,Coverage,negative,en
+136,BlueCross,BlueCross review: coverage is excellent. This experience felt reliable. La couverture est correcte.,4,Coverage,positive,en
+137,BlueCross,BlueCross review: friendly and responsive support. Overall I am satisfied.,5,Customer Service,positive,en
+138,UnitedCare,UnitedCare review: price keeps going up. I would not recommend this.,2,Pricing,negative,en
+139,MutuellePlus,MutuellePlus review: custmoer sevrice was excellent. This experience felt reliable.,4,Customer Service,positive,en
+140,Cigna,Cigna review: many things were not covered. I would not recommend this. La couverture est correcte.,1,Coverage,negative,en
+141,BlueCross,BlueCross review: cancellation was easy. Overall I am satisfied.,4,Cancellation,positive,en
+142,BlueCross,BlueCross review: claims process was average. It was fine in the end. Le remboursement a pris du temps.,3,Claims Processing,neutral,en
+143,MutuellePlus,MutuellePlus review: great value. This experience felt reliable.,5,Pricing,positive,en
+144,MutuellePlus,MutuellePlus review: friendly and responsive support. I would recommend this plan.,5,Customer Service,positive,en
+145,Aetna,"Aetna review: sign up was manageable. Nothing amazing, nothing terrible.",3,Enrollment,neutral,en
+146,HealthFirst,HealthFirst review: broad network. Overall I am satisfied.,5,Coverage,positive,en
+147,BlueCross,BlueCross review: enrollment was okay. There were good and bad parts. L'inscription était simple.,3,Enrollment,neutral,mixed
+148,UnitedCare,UnitedCare review: agent was not helpful. I am disappointed with this company. Le service client a été lent.,1,Customer Service,negative,mixed
+149,BlueCross,BlueCross review: enrollment process was confusing. I would not recommend this.,2,Enrollment,negative,en
+150,Aetna,Aetna review: network is fine. It was fine in the end.,3,Coverage,neutral,en
+151,MutuellePlus,MutuellePlus review: support was rude. I am disappointed with this company.,1,Customer Service,negative,en
+152,BlueCross,BlueCross review: custmoer service never answered. The experience was frustrating.,2,Customer Service,negative,en
+153,MutuellePlus,MutuellePlus review: too expensive. I am disappointed with this company.,1,Pricing,negative,en
+154,UnitedCare,UnitedCare review: website kept failing during enrollment. I am disappointed with this company.,1,Enrollment,negative,en
+155,HealthFirst,HealthFirst review: easy onboarding process. This experience felt reliable.,4,Enrollment,positive,en
+156,UnitedCare,UnitedCare review: benefits were unclear. The experience was frustrating.,1,Coverage,negative,en
+157,HealthFirst,HealthFirst review: friendly and responsive support. I would recommend this plan.,5,Customer Service,positive,en
+158,HealthFirst,HealthFirst review: enrollment process was confusing. I would not recommend this. L'inscription était simple.,1,Enrollment,negative,mixed
+159,MutuellePlus,MutuellePlus review: process was average. There were good and bad parts.,3,Cancellation,neutral,en
+160,BlueCross,BlueCross review: cancellation was easy. I would recommend this plan.,5,Cancellation,positive,en
+161,HealthFirst,HealthFirst review: hidden fees. I would not recommend this.,2,Pricing,negative,en
+162,UnitedCare,UnitedCare review: good price for the coverage. I would recommend this plan.,5,Pricing,positive,en
+163,UnitedCare,UnitedCare review: I waited forever on the phone. I would not recommend this.,1,Customer Service,negative,en
+164,Aetna,Aetna review: coverage is decent. There were good and bad parts.,3,Coverage,neutral,en
+165,HealthFirst,HealthFirst review: very smooth signup. Overall I am satisfied. L'inscription était simple.,4,Enrollment,positive,mixed
+166,HealthFirst,HealthFirst review: enrollment was easy. Overall I am satisfied.,5,Enrollment,positive,en
+167,Cigna,Cigna review: stopped the plan with no problem. Overall I am satisfied.,5,Cancellation,positive,en
+168,BlueCross,BlueCross review: price is okay. It was fine in the end.,3,Pricing,neutral,en
+169,Cigna,Cigna review: claim was processed quickly. This experience felt reliable. Le remboursement a pris du temps.,5,Claims Processing,positive,en
+170,HealthFirst,HealthFirst review: claims were simple and smooth. I would recommend this plan.,4,Claims Processing,positive,en
+171,Aetna,Aetna review: cancellation was impossible. I am disappointed with this company. La résiliation a été compliquée.,1,Cancellation,negative,mixed
+172,HealthFirst,HealthFirst review: quick and simple registration. This experience felt reliable.,4,Enrollment,positive,en
+173,Aetna,Aetna review: support was rude. I am disappointed with this company. Le service client a été lent.,2,Customer Service,negative,mixed
+174,MutuellePlus,MutuellePlus review: billing continued after cancellation. The experience was frustrating. La résiliation a été compliquée.,1,Cancellation,negative,mixed
+175,UnitedCare,UnitedCare review: very efficient claim handling. I would recommend this plan. Le remboursement a pris du temps.,5,Claims Processing,positive,en
+176,BlueCross,BlueCross review: claims took too long. I would not recommend this. Le remboursement a pris du temps.,1,Claims Processing,negative,en
+177,BlueCross,BlueCross review: fast reimbursement. Overall I am satisfied.,4,Claims Processing,positive,en
+178,HealthFirst,HealthFirst review: fast reimbursement. This experience felt reliable.,4,Claims Processing,positive,en
+179,MutuellePlus,MutuellePlus review: great value. Overall I am satisfied.,5,Pricing,positive,en
+180,HealthFirst,HealthFirst review: very affordable. I would recommend this plan.,5,Pricing,positive,en
+181,MutuellePlus,MutuellePlus review: too expensive. The experience was frustrating.,2,Pricing,negative,en
+182,UnitedCare,UnitedCare review: stopped the plan with no problem. Overall I am satisfied. La résiliation a été compliquée.,5,Cancellation,positive,mixed
+183,Cigna,Cigna review: claims took too long. I am disappointed with this company.,1,Claims Processing,negative,en
+184,HealthFirst,HealthFirst review: paperwork was a mess. I am disappointed with this company.,2,Enrollment,negative,en
+185,MutuellePlus,MutuellePlus review: very simple cancellation process. Overall I am satisfied.,5,Cancellation,positive,en
+186,MutuellePlus,MutuellePlus review: not cheap but manageable. There were good and bad parts.,3,Pricing,neutral,en
+187,BlueCross,BlueCross review: claim was processed quickly. I would recommend this plan.,5,Claims Processing,positive,en
+188,BlueCross,BlueCross review: coverage is acceptable. There were good and bad parts.,3,Coverage,neutral,en
+189,Aetna,Aetna review: cancellation was impossible. I would not recommend this.,1,Cancellation,negative,en
+190,Aetna,Aetna review: very efficient claim handling. I would recommend this plan.,5,Claims Processing,positive,en
+191,MutuellePlus,MutuellePlus review: hidden fees. The experience was frustrating. Le prix est trop élevé.,1,Pricing,negative,mixed
+192,Cigna,Cigna review: billing continued after cancellation. The experience was frustrating.,2,Cancellation,negative,en
+193,Cigna,Cigna review: paperwork was a mess. I am disappointed with this company.,1,Enrollment,negative,en
+194,HealthFirst,HealthFirst review: claim was processed quickly. Overall I am satisfied.,5,Claims Processing,positive,en
+195,UnitedCare,UnitedCare review: they made it very hard to cancel. I am disappointed with this company.,1,Cancellation,negative,en
+196,UnitedCare,UnitedCare review: coverage is decent. It was fine in the end.,3,Coverage,neutral,en
+197,BlueCross,"BlueCross review: fair premium overall. Nothing amazing, nothing terrible.",3,Pricing,neutral,en
+198,BlueCross,BlueCross review: many things were not covered. The experience was frustrating.,2,Coverage,negative,en
+199,MutuellePlus,MutuellePlus review: not cheap but manageable. It was fine in the end.,3,Pricing,neutral,en
+200,MutuellePlus,MutuellePlus review: cancellation was impossible. The experience was frustrating.,1,Cancellation,negative,en
+201,HealthFirst,HealthFirst review: fast reimbursement. Overall I am satisfied.,4,Claims Processing,positive,en
+202,MutuellePlus,MutuellePlus review: cancellation was easy. Overall I am satisfied.,5,Cancellation,positive,en
+203,MutuellePlus,MutuellePlus review: support team was very helpful. Overall I am satisfied.,5,Customer Service,positive,en
+204,Cigna,Cigna review: claims process was frustrating. I am disappointed with this company.,2,Claims Processing,negative,en
+205,MutuellePlus,MutuellePlus review: setup took some time but worked. There were good and bad parts.,3,Enrollment,neutral,en
+206,UnitedCare,UnitedCare review: canceling was possible with some effort. There were good and bad parts.,3,Cancellation,neutral,en
+207,MutuellePlus,MutuellePlus review: enrollment was easy. I would recommend this plan.,5,Enrollment,positive,en
+208,Cigna,Cigna review: benefits are very good. Overall I am satisfied. La couverture est correcte.,5,Coverage,positive,en
+209,HealthFirst,HealthFirst review: cost is ridiculous. I would not recommend this.,2,Pricing,negative,en
+210,UnitedCare,UnitedCare review: agent fixed everything quickly. Overall I am satisfied.,4,Customer Service,positive,en
+211,MutuellePlus,MutuellePlus review: cancellation worked but took time. It was fine in the end.,3,Cancellation,neutral,en
+212,BlueCross,"BlueCross review: process was average. Nothing amazing, nothing terrible.",3,Cancellation,neutral,en
+213,MutuellePlus,MutuellePlus review: coverage is excellent. Overall I am satisfied.,4,Coverage,positive,en
+214,HealthFirst,HealthFirst review: they made it very hard to cancel. The experience was frustrating.,1,Cancellation,negative,en
+215,HealthFirst,HealthFirst review: easy onboarding process. I would recommend this plan.,5,Enrollment,positive,en
+216,BlueCross,BlueCross review: very simple cancellation process. Overall I am satisfied.,5,Cancellation,positive,en
+217,UnitedCare,UnitedCare review: price keeps going up. I would not recommend this.,1,Pricing,negative,en
+218,HealthFirst,HealthFirst review: very affordable. This experience felt reliable. Le prix est trop élevé.,5,Pricing,positive,mixed
+219,HealthFirst,HealthFirst review: easy onboarding process. I would recommend this plan.,4,Enrollment,positive,en
+220,UnitedCare,UnitedCare review: good price for the coverage. This experience felt reliable.,5,Pricing,positive,en
+221,Aetna,Aetna review: I waited forever on the phone. The experience was frustrating.,1,Customer Service,negative,en
+222,BlueCross,BlueCross review: reimbursement never arrived. I am disappointed with this company.,2,Claims Processing,negative,en
+223,BlueCross,BlueCross review: support was decent. There were good and bad parts.,3,Customer Service,neutral,en
+224,BlueCross,BlueCross review: claims were simple and smooth. This experience felt reliable.,5,Claims Processing,positive,en
+225,MutuellePlus,MutuellePlus review: very smooth signup. Overall I am satisfied.,5,Enrollment,positive,en
+226,HealthFirst,HealthFirst review: support team was very helpful. Overall I am satisfied.,4,Customer Service,positive,en
+227,Cigna,Cigna review: paperwork was a mess. The experience was frustrating.,2,Enrollment,negative,en
+228,Cigna,Cigna review: very affordable. Overall I am satisfied. Le prix est trop élevé.,4,Pricing,positive,mixed
+229,BlueCross,BlueCross review: claims were simple and smooth. This experience felt reliable.,5,Claims Processing,positive,en
+230,MutuellePlus,MutuellePlus review: benefits are very good. Overall I am satisfied.,5,Coverage,positive,en
+231,HealthFirst,HealthFirst review: network was too small. I would not recommend this.,2,Coverage,negative,en
+232,MutuellePlus,MutuellePlus review: coverage is excellent. This experience felt reliable.,4,Coverage,positive,en
+233,BlueCross,"BlueCross review: coverage is acceptable. Nothing amazing, nothing terrible.",3,Coverage,neutral,en
+234,HealthFirst,HealthFirst review: claims took too long. I would not recommend this.,1,Claims Processing,negative,en
+235,BlueCross,BlueCross review: servce was okay overall. It was fine in the end. Le service client a été lent.,3,Customer Service,neutral,mixed
+236,Aetna,Aetna review: fast reimbursement. Overall I am satisfied.,5,Claims Processing,positive,en
+237,HealthFirst,HealthFirst review: billing continued after cancellation. The experience was frustrating. La résiliation a été compliquée.,2,Cancellation,negative,mixed
+238,MutuellePlus,MutuellePlus review: cancellation worked but took time. There were good and bad parts.,3,Cancellation,neutral,en
+239,Aetna,Aetna review: easy onboarding process. Overall I am satisfied.,5,Enrollment,positive,en
+240,Cigna,Cigna review: custmer servce was excellent. This experience felt reliable.,4,Customer Service,positive,en
+241,BlueCross,BlueCross review: claims were simple and smooth. Overall I am satisfied.,4,Claims Processing,positive,en
+242,Cigna,Cigna review: good price for the coverage. Overall I am satisfied.,5,Pricing,positive,en
+243,Cigna,Cigna review: very smooth signup. This experience felt reliable.,5,Enrollment,positive,en
+244,BlueCross,BlueCross review: enrollment was easy. I would recommend this plan.,5,Enrollment,positive,en
+245,Aetna,Aetna review: friendly and responsive support. Overall I am satisfied. Le service client a été lent.,4,Customer Service,positive,mixed
+246,MutuellePlus,MutuellePlus review: friendly and responsive support. This experience felt reliable.,4,Customer Service,positive,en
+247,MutuellePlus,MutuellePlus review: cancellation was easy. I would recommend this plan.,4,Cancellation,positive,en
+248,Aetna,Aetna review: very simple cancellation process. I would recommend this plan.,5,Cancellation,positive,en
+249,BlueCross,BlueCross review: billing continued after cancellation. I am disappointed with this company.,1,Cancellation,negative,en
+250,Cigna,Cigna review: coverage is acceptable. It was fine in the end.,3,Coverage,neutral,en
+251,UnitedCare,UnitedCare review: price is okay. There were good and bad parts.,3,Pricing,neutral,en
+252,Aetna,Aetna review: sevrice was okay overall. It was fine in the end.,3,Customer Service,neutral,en
+253,HealthFirst,HealthFirst review: stopped the plan with no problem. This experience felt reliable.,5,Cancellation,positive,en
+254,MutuellePlus,MutuellePlus review: coverage is excellent. Overall I am satisfied.,5,Coverage,positive,en
+255,Aetna,Aetna review: very affordable. I would recommend this plan. Le prix est trop élevé.,5,Pricing,positive,mixed
+256,HealthFirst,HealthFirst review: very simple cancellation process. This experience felt reliable.,4,Cancellation,positive,en
+257,BlueCross,BlueCross review: very simple cancellation process. I would recommend this plan.,5,Cancellation,positive,en
+258,Cigna,"Cigna review: support was decent. Nothing amazing, nothing terrible. Le service client a été lent.",3,Customer Service,neutral,mixed
+259,UnitedCare,UnitedCare review: cancellation was easy. Overall I am satisfied.,4,Cancellation,positive,en
+260,HealthFirst,HealthFirst review: coverage is excellent. Overall I am satisfied.,5,Coverage,positive,en
+261,BlueCross,BlueCross review: custmoer service was excellent. Overall I am satisfied.,4,Customer Service,positive,en
+262,HealthFirst,"HealthFirst review: custmer servce solved it eventually. Nothing amazing, nothing terrible.",3,Customer Service,neutral,en
+263,MutuellePlus,MutuellePlus review: claims were simple and smooth. This experience felt reliable.,5,Claims Processing,positive,en
+264,UnitedCare,UnitedCare review: fast reimbursement. Overall I am satisfied.,5,Claims Processing,positive,en
+265,Cigna,Cigna review: coverage is excellent. Overall I am satisfied.,5,Coverage,positive,en
+266,Aetna,Aetna review: claims were simple and smooth. I would recommend this plan.,5,Claims Processing,positive,en
+267,HealthFirst,HealthFirst review: claims were simple and smooth. This experience felt reliable.,4,Claims Processing,positive,en
+268,MutuellePlus,MutuellePlus review: agent was not helpful. I am disappointed with this company.,2,Customer Service,negative,en
+269,Cigna,Cigna review: cancellation was impossible. The experience was frustrating. La résiliation a été compliquée.,2,Cancellation,negative,mixed
+270,BlueCross,BlueCross review: easy onboarding process. This experience felt reliable.,5,Enrollment,positive,en
+271,UnitedCare,UnitedCare review: claims took too long. I would not recommend this.,2,Claims Processing,negative,en
+272,UnitedCare,UnitedCare review: billing continued after cancellation. The experience was frustrating.,2,Cancellation,negative,en
+273,Aetna,"Aetna review: custmer service solved it eventually. Nothing amazing, nothing terrible. Le service client a été lent.",3,Customer Service,neutral,mixed
+274,Cigna,Cigna review: claim was denied. I would not recommend this.,1,Claims Processing,negative,en
+275,UnitedCare,UnitedCare review: reimbursement never arrived. The experience was frustrating.,2,Claims Processing,negative,en
+276,BlueCross,BlueCross review: claims were simple and smooth. I would recommend this plan.,5,Claims Processing,positive,en
+277,Aetna,Aetna review: custmer sevrice never answered. I am disappointed with this company.,1,Customer Service,negative,en
+278,MutuellePlus,MutuellePlus review: great value. This experience felt reliable.,5,Pricing,positive,en
+279,MutuellePlus,MutuellePlus review: almost everything I needed was covered. I would recommend this plan.,4,Coverage,positive,en
+280,BlueCross,BlueCross review: broad network. I would recommend this plan. La couverture est correcte.,5,Coverage,positive,en
+281,Aetna,Aetna review: claims were simple and smooth. This experience felt reliable.,5,Claims Processing,positive,en
+282,BlueCross,BlueCross review: agent was not helpful. I would not recommend this.,1,Customer Service,negative,en
+283,MutuellePlus,MutuellePlus review: claim was processed quickly. Overall I am satisfied.,4,Claims Processing,positive,en
+284,HealthFirst,HealthFirst review: cost is average. It was fine in the end.,3,Pricing,neutral,en
+285,BlueCross,BlueCross review: price is okay. There were good and bad parts.,3,Pricing,neutral,en
+286,BlueCross,BlueCross review: easy onboarding process. I would recommend this plan.,5,Enrollment,positive,en
+287,Cigna,Cigna review: support team was very helpful. Overall I am satisfied.,5,Customer Service,positive,en
+288,Aetna,Aetna review: sign up took forever. I am disappointed with this company.,2,Enrollment,negative,en
+289,Cigna,Cigna review: friendly and responsive support. Overall I am satisfied. Le service client a été lent.,5,Customer Service,positive,mixed
+290,Cigna,Cigna review: fast reimbursement. Overall I am satisfied.,5,Claims Processing,positive,en
+291,UnitedCare,UnitedCare review: custmoer service never answered. I am disappointed with this company.,1,Customer Service,negative,en
+292,BlueCross,BlueCross review: paperwork was a mess. The experience was frustrating.,1,Enrollment,negative,en
+293,HealthFirst,HealthFirst review: cost is average. There were good and bad parts. Le prix est trop élevé.,3,Pricing,neutral,mixed
+294,UnitedCare,UnitedCare review: billing continued after cancellation. I am disappointed with this company. La résiliation a été compliquée.,1,Cancellation,negative,mixed
+295,Cigna,Cigna review: claims process was frustrating. I would not recommend this.,2,Claims Processing,negative,en
+296,BlueCross,BlueCross review: many things were not covered. I am disappointed with this company.,1,Coverage,negative,en
+297,MutuellePlus,MutuellePlus review: good price for the coverage. I would recommend this plan.,5,Pricing,positive,en
+298,BlueCross,BlueCross review: very simple cancellation process. Overall I am satisfied. La résiliation a été compliquée.,4,Cancellation,positive,mixed
+299,MutuellePlus,MutuellePlus review: cancellation was easy. This experience felt reliable.,4,Cancellation,positive,en
+300,HealthFirst,HealthFirst review: cancellation was easy. I would recommend this plan. La résiliation a été compliquée.,5,Cancellation,positive,mixed
+301,BlueCross,BlueCross review: billing continued after cancellation. I would not recommend this.,2,Cancellation,negative,en
+302,Cigna,Cigna review: very efficient claim handling. This experience felt reliable.,5,Claims Processing,positive,en
+303,Cigna,Cigna review: almost everything I needed was covered. This experience felt reliable.,5,Coverage,positive,en
+304,UnitedCare,"UnitedCare review: cancellation worked but took time. Nothing amazing, nothing terrible. La résiliation a été compliquée.",3,Cancellation,neutral,mixed
+305,BlueCross,BlueCross review: price keeps going up. I would not recommend this.,2,Pricing,negative,en
+306,MutuellePlus,MutuellePlus review: hidden fees. I would not recommend this.,1,Pricing,negative,en
+307,HealthFirst,HealthFirst review: claim was denied. The experience was frustrating. Le remboursement a pris du temps.,2,Claims Processing,negative,en
+308,HealthFirst,HealthFirst review: paperwork was a mess. I would not recommend this.,1,Enrollment,negative,en
+309,BlueCross,BlueCross review: broad network. I would recommend this plan.,4,Coverage,positive,en
+310,Aetna,Aetna review: I waited forever on the phone. I am disappointed with this company.,2,Customer Service,negative,en
+311,Aetna,Aetna review: reimbursement never arrived. The experience was frustrating.,1,Claims Processing,negative,en
+312,UnitedCare,UnitedCare review: canceling was possible with some effort. It was fine in the end.,3,Cancellation,neutral,en
+313,Cigna,Cigna review: broad network. Overall I am satisfied. La couverture est correcte.,5,Coverage,positive,en
+314,Aetna,Aetna review: good price for the coverage. Overall I am satisfied.,4,Pricing,positive,en
+315,HealthFirst,HealthFirst review: benefits were unclear. I am disappointed with this company. La couverture est correcte.,1,Coverage,negative,en
+316,MutuellePlus,MutuellePlus review: very simple cancellation process. Overall I am satisfied.,4,Cancellation,positive,en
+317,Cigna,Cigna review: great value. This experience felt reliable.,4,Pricing,positive,en
+318,Cigna,Cigna review: hidden fees. I am disappointed with this company. Le prix est trop élevé.,2,Pricing,negative,mixed
+319,Aetna,Aetna review: very efficient claim handling. This experience felt reliable.,5,Claims Processing,positive,en
+320,Cigna,Cigna review: claims process was frustrating. I am disappointed with this company.,1,Claims Processing,negative,en
+321,Cigna,Cigna review: excellent premium level. This experience felt reliable.,5,Pricing,positive,en
+322,MutuellePlus,"MutuellePlus review: custmer sevrice solved it eventually. Nothing amazing, nothing terrible.",3,Customer Service,neutral,en
+323,Cigna,Cigna review: sign up took forever. I would not recommend this.,1,Enrollment,negative,en
+324,Cigna,Cigna review: claims process was average. There were good and bad parts.,3,Claims Processing,neutral,en
+325,BlueCross,BlueCross review: paperwork was a mess. I would not recommend this.,2,Enrollment,negative,en
+326,HealthFirst,HealthFirst review: claim was processed quickly. This experience felt reliable.,5,Claims Processing,positive,en
+327,MutuellePlus,MutuellePlus review: excellent premium level. Overall I am satisfied. Le prix est trop élevé.,4,Pricing,positive,mixed
+328,Cigna,Cigna review: coverage is excellent. This experience felt reliable.,4,Coverage,positive,en
+329,MutuellePlus,MutuellePlus review: cancellation was easy. Overall I am satisfied.,5,Cancellation,positive,en
+330,HealthFirst,HealthFirst review: very efficient claim handling. This experience felt reliable.,4,Claims Processing,positive,en
+331,UnitedCare,UnitedCare review: enrollment was easy. Overall I am satisfied.,5,Enrollment,positive,en
+332,Cigna,"Cigna review: canceling was possible with some effort. Nothing amazing, nothing terrible.",3,Cancellation,neutral,en
+333,MutuellePlus,MutuellePlus review: website kept failing during enrollment. The experience was frustrating.,1,Enrollment,negative,en
+334,HealthFirst,HealthFirst review: easy onboarding process. This experience felt reliable.,5,Enrollment,positive,en
+335,UnitedCare,UnitedCare review: enrollment was okay. It was fine in the end.,3,Enrollment,neutral,en
+336,Cigna,Cigna review: premium increased again. The experience was frustrating.,1,Pricing,negative,en
+337,HealthFirst,HealthFirst review: very efficient claim handling. Overall I am satisfied. Le remboursement a pris du temps.,4,Claims Processing,positive,en
+338,Aetna,Aetna review: process was average. There were good and bad parts. La résiliation a été compliquée.,3,Cancellation,neutral,mixed
+339,MutuellePlus,MutuellePlus review: very smooth signup. I would recommend this plan.,4,Enrollment,positive,en
+340,UnitedCare,UnitedCare review: claim was processed quickly. I would recommend this plan.,5,Claims Processing,positive,en
+341,UnitedCare,UnitedCare review: very affordable. I would recommend this plan.,5,Pricing,positive,en
+342,HealthFirst,HealthFirst review: fast reimbursement. This experience felt reliable.,5,Claims Processing,positive,en
+343,Aetna,Aetna review: coverage is acceptable. It was fine in the end.,3,Coverage,neutral,en
+344,Aetna,Aetna review: great value. Overall I am satisfied.,4,Pricing,positive,en
+345,Aetna,Aetna review: setup took some time but worked. There were good and bad parts.,3,Enrollment,neutral,en
+346,UnitedCare,UnitedCare review: agent fixed everything quickly. This experience felt reliable.,5,Customer Service,positive,en
+347,UnitedCare,UnitedCare review: claims took too long. I would not recommend this. Le remboursement a pris du temps.,1,Claims Processing,negative,en
+348,UnitedCare,UnitedCare review: cost is ridiculous. The experience was frustrating.,1,Pricing,negative,en
+349,MutuellePlus,MutuellePlus review: very affordable. This experience felt reliable.,5,Pricing,positive,en
+350,Aetna,Aetna review: premium increased again. I would not recommend this.,2,Pricing,negative,en
+351,BlueCross,BlueCross review: I waited forever on the phone. I am disappointed with this company. Le service client a été lent.,1,Customer Service,negative,mixed
+352,Aetna,Aetna review: many things were not covered. I am disappointed with this company. La couverture est correcte.,2,Coverage,negative,en
+353,UnitedCare,UnitedCare review: customer service solved it eventually. It was fine in the end.,3,Customer Service,neutral,en
+354,BlueCross,BlueCross review: stopped the plan with no problem. Overall I am satisfied.,5,Cancellation,positive,en
+355,BlueCross,BlueCross review: network was too small. The experience was frustrating.,1,Coverage,negative,en
+356,Cigna,Cigna review: enrollment was okay. It was fine in the end.,3,Enrollment,neutral,en
+357,Aetna,Aetna review: cancel process was confusing. The experience was frustrating.,1,Cancellation,negative,en
+358,BlueCross,BlueCross review: I waited forever on the phone. I would not recommend this. Le service client a été lent.,2,Customer Service,negative,mixed
+359,BlueCross,BlueCross review: coverage was limited. I would not recommend this.,2,Coverage,negative,en
+360,HealthFirst,HealthFirst review: broad network. I would recommend this plan.,4,Coverage,positive,en
+361,UnitedCare,UnitedCare review: support was decent. It was fine in the end.,3,Customer Service,neutral,en
+362,MutuellePlus,MutuellePlus review: friendly and responsive support. This experience felt reliable.,5,Customer Service,positive,en
+363,BlueCross,BlueCross review: claim was processed quickly. This experience felt reliable.,4,Claims Processing,positive,en
+364,HealthFirst,HealthFirst review: enrollment was easy. This experience felt reliable. L'inscription était simple.,5,Enrollment,positive,mixed
+365,Aetna,Aetna review: cost is average. There were good and bad parts.,3,Pricing,neutral,en
+366,Cigna,Cigna review: premium increased again. The experience was frustrating.,1,Pricing,negative,en
+367,BlueCross,BlueCross review: cost is ridiculous. The experience was frustrating.,2,Pricing,negative,en
+368,MutuellePlus,MutuellePlus review: agent fixed everything quickly. I would recommend this plan.,5,Customer Service,positive,en
+369,HealthFirst,HealthFirst review: cancellation was easy. This experience felt reliable.,4,Cancellation,positive,en
+370,MutuellePlus,MutuellePlus review: support was decent. It was fine in the end.,3,Customer Service,neutral,en
+371,MutuellePlus,MutuellePlus review: cancellation was impossible. The experience was frustrating. La résiliation a été compliquée.,2,Cancellation,negative,mixed
+372,BlueCross,BlueCross review: almost everything I needed was covered. This experience felt reliable.,5,Coverage,positive,en
+373,UnitedCare,UnitedCare review: cancellation was easy. This experience felt reliable.,5,Cancellation,positive,en
+374,UnitedCare,UnitedCare review: agent fixed everything quickly. I would recommend this plan.,4,Customer Service,positive,en
+375,UnitedCare,UnitedCare review: great value. I would recommend this plan. Le prix est trop élevé.,5,Pricing,positive,mixed
+376,Cigna,Cigna review: enrollment process was confusing. The experience was frustrating.,2,Enrollment,negative,en
+377,BlueCross,BlueCross review: stopped the plan with no problem. This experience felt reliable.,4,Cancellation,positive,en
+378,Cigna,"Cigna review: sevrice was okay overall. Nothing amazing, nothing terrible.",3,Customer Service,neutral,en
+379,UnitedCare,UnitedCare review: cancellation was easy. This experience felt reliable.,4,Cancellation,positive,en
+380,BlueCross,BlueCross review: very efficient claim handling. I would recommend this plan.,5,Claims Processing,positive,en
+381,UnitedCare,UnitedCare review: claims took too long. I am disappointed with this company.,1,Claims Processing,negative,en
+382,HealthFirst,HealthFirst review: coverage is acceptable. There were good and bad parts. La couverture est correcte.,3,Coverage,neutral,en
+383,MutuellePlus,MutuellePlus review: stopped the plan with no problem. I would recommend this plan. La résiliation a été compliquée.,5,Cancellation,positive,mixed
+384,MutuellePlus,"MutuellePlus review: canceling was possible with some effort. Nothing amazing, nothing terrible.",3,Cancellation,neutral,en
+385,BlueCross,BlueCross review: benefits are very good. This experience felt reliable.,4,Coverage,positive,en
+386,BlueCross,BlueCross review: almost everything I needed was covered. Overall I am satisfied.,4,Coverage,positive,en
+387,BlueCross,BlueCross review: price is okay. There were good and bad parts.,3,Pricing,neutral,en
+388,Aetna,Aetna review: cancellation worked but took time. It was fine in the end.,3,Cancellation,neutral,en
+389,Aetna,Aetna review: enrollment process was confusing. I would not recommend this. L'inscription était simple.,2,Enrollment,negative,mixed
+390,MutuellePlus,MutuellePlus review: process was average. It was fine in the end.,3,Cancellation,neutral,en
+391,UnitedCare,UnitedCare review: custmer service solved it eventually. There were good and bad parts.,3,Customer Service,neutral,en
+392,MutuellePlus,MutuellePlus review: very simple cancellation process. This experience felt reliable.,4,Cancellation,positive,en
+393,Aetna,Aetna review: almost everything I needed was covered. I would recommend this plan.,5,Coverage,positive,en
+394,MutuellePlus,MutuellePlus review: cancellation was easy. I would recommend this plan.,4,Cancellation,positive,en
+395,MutuellePlus,MutuellePlus review: sign up was manageable. It was fine in the end. L'inscription était simple.,3,Enrollment,neutral,mixed
+396,Cigna,Cigna review: very smooth signup. I would recommend this plan.,5,Enrollment,positive,en
+397,MutuellePlus,MutuellePlus review: stopped the plan with no problem. I would recommend this plan.,5,Cancellation,positive,en
+398,Cigna,Cigna review: cancellation was impossible. I would not recommend this. La résiliation a été compliquée.,2,Cancellation,negative,mixed
+399,HealthFirst,HealthFirst review: custmer servce was excellent. I would recommend this plan.,4,Customer Service,positive,en
+400,Aetna,"Aetna review: process was average. Nothing amazing, nothing terrible.",3,Cancellation,neutral,en
+401,MutuellePlus,MutuellePlus review: cancel process was confusing. The experience was frustrating. La résiliation a été compliquée.,1,Cancellation,negative,mixed
+402,BlueCross,BlueCross review: almost everything I needed was covered. Overall I am satisfied.,5,Coverage,positive,en
+403,BlueCross,BlueCross review: canceling was possible with some effort. There were good and bad parts.,3,Cancellation,neutral,en
+404,MutuellePlus,MutuellePlus review: friendly and responsive support. This experience felt reliable.,5,Customer Service,positive,en
+405,Cigna,Cigna review: good price for the coverage. This experience felt reliable.,5,Pricing,positive,en
+406,BlueCross,BlueCross review: agent fixed everything quickly. Overall I am satisfied. Le service client a été lent.,4,Customer Service,positive,mixed
+407,MutuellePlus,MutuellePlus review: benefits were unclear. I am disappointed with this company.,2,Coverage,negative,en
+408,HealthFirst,HealthFirst review: quick and simple registration. This experience felt reliable.,4,Enrollment,positive,en
+409,BlueCross,BlueCross review: sign up took forever. I am disappointed with this company.,1,Enrollment,negative,en
+410,BlueCross,BlueCross review: quick and simple registration. This experience felt reliable.,4,Enrollment,positive,en
+411,MutuellePlus,MutuellePlus review: coverage is excellent. This experience felt reliable.,4,Coverage,positive,en
+412,HealthFirst,HealthFirst review: support team was very helpful. This experience felt reliable.,4,Customer Service,positive,en
+413,MutuellePlus,MutuellePlus review: excellent premium level. This experience felt reliable. Le prix est trop élevé.,4,Pricing,positive,mixed
+414,Aetna,Aetna review: broad network. Overall I am satisfied.,4,Coverage,positive,en
+415,Aetna,Aetna review: cost is average. It was fine in the end.,3,Pricing,neutral,en
+416,Aetna,Aetna review: support team was very helpful. This experience felt reliable.,5,Customer Service,positive,en
+417,Cigna,Cigna review: coverage is acceptable. It was fine in the end.,3,Coverage,neutral,en
+418,Cigna,Cigna review: very simple cancellation process. Overall I am satisfied.,4,Cancellation,positive,en
+419,UnitedCare,UnitedCare review: enrollment was easy. I would recommend this plan.,4,Enrollment,positive,en
+420,Aetna,Aetna review: almost everything I needed was covered. I would recommend this plan. La couverture est correcte.,4,Coverage,positive,en
+421,UnitedCare,UnitedCare review: paperwork was a mess. I am disappointed with this company.,2,Enrollment,negative,en
+422,UnitedCare,UnitedCare review: very efficient claim handling. I would recommend this plan.,5,Claims Processing,positive,en
+423,Aetna,Aetna review: customer sevrice was excellent. I would recommend this plan.,4,Customer Service,positive,en
+424,HealthFirst,HealthFirst review: cancellation was easy. This experience felt reliable.,4,Cancellation,positive,en
+425,Cigna,Cigna review: claims were simple and smooth. This experience felt reliable.,4,Claims Processing,positive,en
+426,BlueCross,BlueCross review: fast reimbursement. Overall I am satisfied.,4,Claims Processing,positive,en
+427,Cigna,Cigna review: custmer sevrice solved it eventually. There were good and bad parts.,3,Customer Service,neutral,en
+428,HealthFirst,HealthFirst review: coverage was limited. I am disappointed with this company.,1,Coverage,negative,en
+429,Aetna,Aetna review: setup took some time but worked. It was fine in the end.,3,Enrollment,neutral,en
+430,MutuellePlus,MutuellePlus review: claim was processed quickly. This experience felt reliable.,5,Claims Processing,positive,en
+431,Aetna,Aetna review: stopped the plan with no problem. Overall I am satisfied.,4,Cancellation,positive,en
+432,Cigna,Cigna review: quick and simple registration. This experience felt reliable.,5,Enrollment,positive,en
+433,Cigna,Cigna review: claim was processed quickly. This experience felt reliable.,5,Claims Processing,positive,en
+434,BlueCross,BlueCross review: support team was very helpful. Overall I am satisfied.,4,Customer Service,positive,en
+435,HealthFirst,"HealthFirst review: canceling was possible with some effort. Nothing amazing, nothing terrible.",3,Cancellation,neutral,en
+436,Cigna,"Cigna review: benefits are average. Nothing amazing, nothing terrible.",3,Coverage,neutral,en
+437,BlueCross,BlueCross review: enrollment process was confusing. I am disappointed with this company.,1,Enrollment,negative,en
+438,MutuellePlus,MutuellePlus review: custmer service was excellent. Overall I am satisfied.,4,Customer Service,positive,en
+439,BlueCross,BlueCross review: quick and simple registration. I would recommend this plan.,4,Enrollment,positive,en
+440,UnitedCare,"UnitedCare review: custmoer service solved it eventually. Nothing amazing, nothing terrible.",3,Customer Service,neutral,en
+441,BlueCross,BlueCross review: cancellation was impossible. I would not recommend this.,1,Cancellation,negative,en
+442,Cigna,Cigna review: coverage was limited. I am disappointed with this company.,1,Coverage,negative,en
+443,Aetna,Aetna review: easy onboarding process. Overall I am satisfied.,5,Enrollment,positive,en
+444,HealthFirst,HealthFirst review: coverage was limited. I would not recommend this.,1,Coverage,negative,en
+445,HealthFirst,HealthFirst review: agent fixed everything quickly. Overall I am satisfied.,5,Customer Service,positive,en
+446,Cigna,Cigna review: claim was processed quickly. Overall I am satisfied.,4,Claims Processing,positive,en
+447,Aetna,Aetna review: sign up took forever. I would not recommend this.,2,Enrollment,negative,en
+448,Cigna,Cigna review: fair premium overall. It was fine in the end.,3,Pricing,neutral,en
+449,UnitedCare,UnitedCare review: claims took too long. I am disappointed with this company.,2,Claims Processing,negative,en
+450,MutuellePlus,MutuellePlus review: friendly and responsive support. This experience felt reliable.,5,Customer Service,positive,en
+451,Aetna,Aetna review: website kept failing during enrollment. I would not recommend this. L'inscription était simple.,1,Enrollment,negative,mixed
+452,Aetna,Aetna review: cancellation was impossible. I am disappointed with this company. La résiliation a été compliquée.,2,Cancellation,negative,mixed
+453,BlueCross,BlueCross review: reimbursement never arrived. I am disappointed with this company. Le remboursement a pris du temps.,2,Claims Processing,negative,en
+454,BlueCross,BlueCross review: coverage is excellent. Overall I am satisfied.,5,Coverage,positive,en
+455,Cigna,Cigna review: I waited forever on the phone. The experience was frustrating.,2,Customer Service,negative,en
+456,MutuellePlus,MutuellePlus review: too expensive. I am disappointed with this company.,1,Pricing,negative,en
+457,HealthFirst,HealthFirst review: cost is ridiculous. The experience was frustrating.,2,Pricing,negative,en
+458,Cigna,Cigna review: cost is ridiculous. I would not recommend this.,2,Pricing,negative,en
+459,Cigna,Cigna review: friendly and responsive support. I would recommend this plan.,4,Customer Service,positive,en
+460,BlueCross,BlueCross review: quick and simple registration. Overall I am satisfied. L'inscription était simple.,5,Enrollment,positive,mixed
+461,MutuellePlus,MutuellePlus review: benefits were unclear. I would not recommend this.,2,Coverage,negative,en
+462,MutuellePlus,MutuellePlus review: benefits are very good. I would recommend this plan.,5,Coverage,positive,en
+463,Cigna,Cigna review: coverage is excellent. I would recommend this plan. La couverture est correcte.,5,Coverage,positive,en
+464,MutuellePlus,MutuellePlus review: paperwork was a mess. I would not recommend this.,2,Enrollment,negative,en
+465,MutuellePlus,MutuellePlus review: good price for the coverage. I would recommend this plan.,4,Pricing,positive,en
+466,Aetna,Aetna review: cancellation was easy. This experience felt reliable.,4,Cancellation,positive,en
+467,Aetna,Aetna review: cancellation was impossible. The experience was frustrating. La résiliation a été compliquée.,1,Cancellation,negative,mixed
+468,UnitedCare,UnitedCare review: friendly and responsive support. I would recommend this plan.,5,Customer Service,positive,en
+469,UnitedCare,UnitedCare review: coverage is excellent. This experience felt reliable.,4,Coverage,positive,en
+470,BlueCross,"BlueCross review: cost is average. Nothing amazing, nothing terrible.",3,Pricing,neutral,en
+471,Aetna,Aetna review: too expensive. I would not recommend this.,2,Pricing,negative,en
+472,Cigna,Cigna review: claim was processed quickly. Overall I am satisfied.,5,Claims Processing,positive,en
+473,Cigna,Cigna review: claims process was frustrating. I am disappointed with this company.,2,Claims Processing,negative,en
+474,HealthFirst,HealthFirst review: very smooth signup. Overall I am satisfied.,4,Enrollment,positive,en
+475,UnitedCare,UnitedCare review: billing continued after cancellation. I am disappointed with this company.,1,Cancellation,negative,en
+476,MutuellePlus,MutuellePlus review: coverage is excellent. I would recommend this plan.,5,Coverage,positive,en
+477,UnitedCare,"UnitedCare review: not cheap but manageable. Nothing amazing, nothing terrible.",3,Pricing,neutral,en
+478,UnitedCare,UnitedCare review: enrollment was okay. It was fine in the end.,3,Enrollment,neutral,en
+479,UnitedCare,"UnitedCare review: claims process was average. Nothing amazing, nothing terrible.",3,Claims Processing,neutral,en
+480,UnitedCare,"UnitedCare review: not cheap but manageable. Nothing amazing, nothing terrible.",3,Pricing,neutral,en
+481,UnitedCare,UnitedCare review: very affordable. This experience felt reliable.,4,Pricing,positive,en
+482,Cigna,Cigna review: friendly and responsive support. This experience felt reliable. Le service client a été lent.,5,Customer Service,positive,mixed
+483,BlueCross,BlueCross review: claims were okay. There were good and bad parts.,3,Claims Processing,neutral,en
+484,HealthFirst,HealthFirst review: broad network. This experience felt reliable.,5,Coverage,positive,en
+485,HealthFirst,HealthFirst review: enrollment was easy. Overall I am satisfied.,5,Enrollment,positive,en
+486,MutuellePlus,MutuellePlus review: excellent premium level. This experience felt reliable.,4,Pricing,positive,en
+487,HealthFirst,HealthFirst review: friendly and responsive support. This experience felt reliable. Le service client a été lent.,4,Customer Service,positive,mixed
+488,HealthFirst,HealthFirst review: they made it very hard to cancel. I am disappointed with this company.,1,Cancellation,negative,en
+489,UnitedCare,UnitedCare review: support was rude. I would not recommend this. Le service client a été lent.,2,Customer Service,negative,mixed
+490,UnitedCare,UnitedCare review: benefits are average. It was fine in the end.,3,Coverage,neutral,en
+491,MutuellePlus,MutuellePlus review: customer servce never answered. I would not recommend this.,2,Customer Service,negative,en
+492,Cigna,Cigna review: enrollment was easy. This experience felt reliable.,4,Enrollment,positive,en
+493,HealthFirst,HealthFirst review: stopped the plan with no problem. This experience felt reliable.,5,Cancellation,positive,en
+494,BlueCross,BlueCross review: support team was very helpful. This experience felt reliable. Le service client a été lent.,5,Customer Service,positive,mixed
+495,Aetna,Aetna review: coverage is acceptable. It was fine in the end.,3,Coverage,neutral,en
+496,MutuellePlus,MutuellePlus review: custmoer servce was excellent. This experience felt reliable.,5,Customer Service,positive,en
+497,HealthFirst,HealthFirst review: stopped the plan with no problem. I would recommend this plan.,5,Cancellation,positive,en
+498,Aetna,Aetna review: broad network. This experience felt reliable.,4,Coverage,positive,en
+499,Cigna,Cigna review: cancel process was confusing. The experience was frustrating.,2,Cancellation,negative,en
+500,Aetna,Aetna review: great value. Overall I am satisfied.,4,Pricing,positive,en
+501,BlueCross,BlueCross review: good price for the coverage. Overall I am satisfied.,5,Pricing,positive,en
+502,BlueCross,BlueCross review: friendly and responsive support. I would recommend this plan.,5,Customer Service,positive,en
+503,Aetna,Aetna review: broad network. This experience felt reliable.,4,Coverage,positive,en
+504,MutuellePlus,"MutuellePlus review: sign up was manageable. Nothing amazing, nothing terrible.",3,Enrollment,neutral,en
+505,Cigna,Cigna review: they made it very hard to cancel. The experience was frustrating.,1,Cancellation,negative,en
+506,BlueCross,BlueCross review: network was too small. The experience was frustrating.,1,Coverage,negative,en
+507,Cigna,Cigna review: coverage is decent. It was fine in the end.,3,Coverage,neutral,en
+508,UnitedCare,UnitedCare review: cancellation worked but took time. It was fine in the end. La résiliation a été compliquée.,3,Cancellation,neutral,mixed
+509,Cigna,Cigna review: broad network. This experience felt reliable.,5,Coverage,positive,en
+510,HealthFirst,HealthFirst review: support team was very helpful. I would recommend this plan.,5,Customer Service,positive,en
+511,BlueCross,BlueCross review: cancellation was impossible. I am disappointed with this company. La résiliation a été compliquée.,1,Cancellation,negative,mixed
+512,BlueCross,BlueCross review: stopped the plan with no problem. I would recommend this plan.,4,Cancellation,positive,en
+513,UnitedCare,UnitedCare review: very smooth signup. I would recommend this plan.,5,Enrollment,positive,en
+514,Aetna,Aetna review: customer sevrice never answered. The experience was frustrating.,1,Customer Service,negative,en
+515,MutuellePlus,MutuellePlus review: stopped the plan with no problem. I would recommend this plan. La résiliation a été compliquée.,5,Cancellation,positive,mixed
+516,Cigna,Cigna review: broad network. This experience felt reliable.,5,Coverage,positive,en
+517,Cigna,"Cigna review: benefits are average. Nothing amazing, nothing terrible.",3,Coverage,neutral,en
+518,HealthFirst,HealthFirst review: cancellation was easy. Overall I am satisfied.,5,Cancellation,positive,en
+519,MutuellePlus,MutuellePlus review: coverage is excellent. I would recommend this plan.,4,Coverage,positive,en
+520,HealthFirst,HealthFirst review: support was decent. There were good and bad parts.,3,Customer Service,neutral,en
+521,UnitedCare,UnitedCare review: coverage is excellent. Overall I am satisfied. La couverture est correcte.,5,Coverage,positive,en
+522,Aetna,Aetna review: support team was very helpful. Overall I am satisfied.,5,Customer Service,positive,en
+523,BlueCross,BlueCross review: fast reimbursement. Overall I am satisfied.,5,Claims Processing,positive,en
+524,UnitedCare,UnitedCare review: enrollment process was confusing. I would not recommend this.,1,Enrollment,negative,en
+525,BlueCross,BlueCross review: canceling was possible with some effort. It was fine in the end.,3,Cancellation,neutral,en
+526,Aetna,Aetna review: canceling was possible with some effort. There were good and bad parts.,3,Cancellation,neutral,en
+527,BlueCross,BlueCross review: very simple cancellation process. Overall I am satisfied. La résiliation a été compliquée.,4,Cancellation,positive,mixed
+528,HealthFirst,HealthFirst review: fast reimbursement. Overall I am satisfied. Le remboursement a pris du temps.,4,Claims Processing,positive,en
+529,BlueCross,BlueCross review: stopped the plan with no problem. I would recommend this plan.,4,Cancellation,positive,en
+530,HealthFirst,HealthFirst review: stopped the plan with no problem. I would recommend this plan. La résiliation a été compliquée.,5,Cancellation,positive,mixed
+531,HealthFirst,HealthFirst review: network was too small. I am disappointed with this company.,1,Coverage,negative,en
+532,UnitedCare,UnitedCare review: coverage was limited. I am disappointed with this company.,2,Coverage,negative,en
+533,BlueCross,BlueCross review: enrollment was okay. There were good and bad parts.,3,Enrollment,neutral,en
+534,Aetna,Aetna review: cost is ridiculous. I am disappointed with this company.,1,Pricing,negative,en
+535,BlueCross,BlueCross review: many things were not covered. The experience was frustrating.,1,Coverage,negative,en
+536,UnitedCare,UnitedCare review: claim was denied. I am disappointed with this company.,1,Claims Processing,negative,en
+537,UnitedCare,UnitedCare review: fast reimbursement. I would recommend this plan.,4,Claims Processing,positive,en
+538,MutuellePlus,MutuellePlus review: hidden fees. The experience was frustrating.,2,Pricing,negative,en
+539,HealthFirst,HealthFirst review: benefits were unclear. I would not recommend this. La couverture est correcte.,1,Coverage,negative,en
+540,BlueCross,BlueCross review: claims were simple and smooth. I would recommend this plan.,4,Claims Processing,positive,en
+541,Aetna,Aetna review: cancellation worked but took time. It was fine in the end.,3,Cancellation,neutral,en
+542,UnitedCare,UnitedCare review: enrollment was easy. I would recommend this plan.,5,Enrollment,positive,en
+543,MutuellePlus,MutuellePlus review: support was rude. The experience was frustrating.,2,Customer Service,negative,en
+544,Cigna,Cigna review: enrollment was easy. This experience felt reliable.,5,Enrollment,positive,en
+545,MutuellePlus,MutuellePlus review: custmer service was excellent. I would recommend this plan.,4,Customer Service,positive,en
+546,BlueCross,"BlueCross review: claim took some time but got handled. Nothing amazing, nothing terrible. Le remboursement a pris du temps.",3,Claims Processing,neutral,en
+547,MutuellePlus,MutuellePlus review: very simple cancellation process. Overall I am satisfied.,5,Cancellation,positive,en
+548,Cigna,Cigna review: almost everything I needed was covered. Overall I am satisfied.,4,Coverage,positive,en
+549,HealthFirst,HealthFirst review: excellent premium level. Overall I am satisfied.,5,Pricing,positive,en
+550,Aetna,Aetna review: quick and simple registration. Overall I am satisfied. L'inscription était simple.,4,Enrollment,positive,mixed
+551,Cigna,Cigna review: sign up took forever. I am disappointed with this company.,1,Enrollment,negative,en
+552,MutuellePlus,MutuellePlus review: coverage was limited. The experience was frustrating.,1,Coverage,negative,en
+553,BlueCross,"BlueCross review: benefits are average. Nothing amazing, nothing terrible.",3,Coverage,neutral,en
+554,UnitedCare,UnitedCare review: fast reimbursement. Overall I am satisfied. Le remboursement a pris du temps.,4,Claims Processing,positive,en
+555,BlueCross,BlueCross review: benefits were unclear. I am disappointed with this company.,1,Coverage,negative,en
+556,UnitedCare,UnitedCare review: cancel process was confusing. I would not recommend this.,1,Cancellation,negative,en
+557,HealthFirst,HealthFirst review: claims were simple and smooth. Overall I am satisfied.,4,Claims Processing,positive,en
+558,UnitedCare,UnitedCare review: very simple cancellation process. I would recommend this plan.,4,Cancellation,positive,en
+559,Aetna,Aetna review: very simple cancellation process. I would recommend this plan.,5,Cancellation,positive,en
+560,MutuellePlus,MutuellePlus review: very efficient claim handling. I would recommend this plan. Le remboursement a pris du temps.,5,Claims Processing,positive,en
+561,UnitedCare,UnitedCare review: enrollment process was confusing. The experience was frustrating.,1,Enrollment,negative,en
+562,BlueCross,BlueCross review: quick and simple registration. This experience felt reliable.,4,Enrollment,positive,en
+563,MutuellePlus,MutuellePlus review: friendly and responsive support. This experience felt reliable.,5,Customer Service,positive,en
+564,UnitedCare,UnitedCare review: website kept failing during enrollment. I would not recommend this.,2,Enrollment,negative,en
+565,Aetna,Aetna review: broad network. Overall I am satisfied. La couverture est correcte.,4,Coverage,positive,en
+566,UnitedCare,UnitedCare review: quick and simple registration. Overall I am satisfied.,5,Enrollment,positive,en
+567,HealthFirst,HealthFirst review: very smooth signup. This experience felt reliable.,5,Enrollment,positive,en
+568,HealthFirst,HealthFirst review: billing continued after cancellation. The experience was frustrating. La résiliation a été compliquée.,2,Cancellation,negative,mixed
+569,HealthFirst,HealthFirst review: claims were okay. There were good and bad parts. Le remboursement a pris du temps.,3,Claims Processing,neutral,en
+570,UnitedCare,UnitedCare review: claims process was average. It was fine in the end.,3,Claims Processing,neutral,en
+571,Cigna,Cigna review: custmer service was excellent. Overall I am satisfied. Le service client a été lent.,4,Customer Service,positive,mixed
+572,Cigna,Cigna review: very simple cancellation process. Overall I am satisfied.,4,Cancellation,positive,en
+573,UnitedCare,UnitedCare review: claim was denied. The experience was frustrating. Le remboursement a pris du temps.,1,Claims Processing,negative,en
+574,MutuellePlus,MutuellePlus review: cancellation was easy. Overall I am satisfied.,4,Cancellation,positive,en
+575,Cigna,Cigna review: custmoer service solved it eventually. There were good and bad parts.,3,Customer Service,neutral,en
+576,Cigna,Cigna review: claims process was average. There were good and bad parts. Le remboursement a pris du temps.,3,Claims Processing,neutral,en
+577,Aetna,Aetna review: support was rude. I am disappointed with this company.,1,Customer Service,negative,en
+578,MutuellePlus,MutuellePlus review: they made it very hard to cancel. I would not recommend this.,2,Cancellation,negative,en
+579,Cigna,Cigna review: coverage is excellent. This experience felt reliable.,4,Coverage,positive,en
+580,MutuellePlus,MutuellePlus review: almost everything I needed was covered. This experience felt reliable. La couverture est correcte.,4,Coverage,positive,en
+581,UnitedCare,UnitedCare review: fast reimbursement. I would recommend this plan.,4,Claims Processing,positive,en
+582,Aetna,Aetna review: claims were simple and smooth. I would recommend this plan. Le remboursement a pris du temps.,5,Claims Processing,positive,en
+583,HealthFirst,HealthFirst review: sign up took forever. The experience was frustrating. L'inscription était simple.,2,Enrollment,negative,mixed
+584,UnitedCare,UnitedCare review: custmoer servce was excellent. I would recommend this plan. Le service client a été lent.,4,Customer Service,positive,mixed
+585,Cigna,Cigna review: network was too small. I am disappointed with this company.,2,Coverage,negative,en
+586,UnitedCare,UnitedCare review: coverage was limited. I would not recommend this.,2,Coverage,negative,en
+587,Aetna,Aetna review: setup took some time but worked. It was fine in the end.,3,Enrollment,neutral,en
+588,UnitedCare,UnitedCare review: custmoer service solved it eventually. There were good and bad parts.,3,Customer Service,neutral,en
+589,Cigna,"Cigna review: claims process was average. Nothing amazing, nothing terrible. Le remboursement a pris du temps.",3,Claims Processing,neutral,en
+590,MutuellePlus,MutuellePlus review: support team was very helpful. Overall I am satisfied. Le service client a été lent.,5,Customer Service,positive,mixed
+591,BlueCross,BlueCross review: coverage was limited. I am disappointed with this company.,2,Coverage,negative,en
+592,MutuellePlus,MutuellePlus review: broad network. Overall I am satisfied.,5,Coverage,positive,en
+593,Aetna,Aetna review: enrollment was easy. I would recommend this plan.,5,Enrollment,positive,en
+594,MutuellePlus,MutuellePlus review: very simple cancellation process. Overall I am satisfied.,5,Cancellation,positive,en
+595,Cigna,Cigna review: claims were simple and smooth. I would recommend this plan. Le remboursement a pris du temps.,4,Claims Processing,positive,en
+596,Aetna,Aetna review: setup took some time but worked. It was fine in the end. L'inscription était simple.,3,Enrollment,neutral,mixed
+597,HealthFirst,HealthFirst review: network is fine. There were good and bad parts.,3,Coverage,neutral,en
+598,UnitedCare,UnitedCare review: benefits are very good. This experience felt reliable.,5,Coverage,positive,en
+599,BlueCross,BlueCross review: billing continued after cancellation. I am disappointed with this company.,1,Cancellation,negative,en
+600,HealthFirst,HealthFirst review: broad network. I would recommend this plan.,5,Coverage,positive,en
+601,Aetna,Aetna review: claim was processed quickly. I would recommend this plan.,4,Claims Processing,positive,en
+602,Aetna,Aetna review: claims were simple and smooth. Overall I am satisfied.,4,Claims Processing,positive,en
+603,BlueCross,BlueCross review: customer servce was excellent. I would recommend this plan.,5,Customer Service,positive,en
+604,BlueCross,BlueCross review: price keeps going up. The experience was frustrating.,1,Pricing,negative,en
+605,HealthFirst,HealthFirst review: cancellation was easy. This experience felt reliable. La résiliation a été compliquée.,4,Cancellation,positive,mixed
+606,MutuellePlus,MutuellePlus review: I waited forever on the phone. I am disappointed with this company. Le service client a été lent.,2,Customer Service,negative,mixed
+607,Aetna,Aetna review: support team was very helpful. I would recommend this plan.,4,Customer Service,positive,en
+608,MutuellePlus,MutuellePlus review: very simple cancellation process. This experience felt reliable.,5,Cancellation,positive,en
+609,Aetna,Aetna review: almost everything I needed was covered. I would recommend this plan.,5,Coverage,positive,en
+610,Aetna,Aetna review: almost everything I needed was covered. Overall I am satisfied.,5,Coverage,positive,en
+611,Aetna,Aetna review: customer sevrice was excellent. I would recommend this plan. Le service client a été lent.,5,Customer Service,positive,mixed
+612,UnitedCare,UnitedCare review: claims process was average. There were good and bad parts.,3,Claims Processing,neutral,en
+613,UnitedCare,UnitedCare review: great value. This experience felt reliable.,4,Pricing,positive,en
+614,MutuellePlus,"MutuellePlus review: enrollment was okay. Nothing amazing, nothing terrible. L'inscription était simple.",3,Enrollment,neutral,mixed
+615,HealthFirst,HealthFirst review: fast reimbursement. I would recommend this plan.,5,Claims Processing,positive,en
+616,Aetna,Aetna review: process was average. There were good and bad parts.,3,Cancellation,neutral,en
+617,BlueCross,BlueCross review: too expensive. I would not recommend this.,1,Pricing,negative,en
+618,UnitedCare,UnitedCare review: paperwork was a mess. I would not recommend this. L'inscription était simple.,1,Enrollment,negative,mixed
+619,UnitedCare,UnitedCare review: very affordable. This experience felt reliable.,4,Pricing,positive,en
+620,BlueCross,BlueCross review: claim was processed quickly. I would recommend this plan.,4,Claims Processing,positive,en
+621,HealthFirst,HealthFirst review: cancellation was easy. I would recommend this plan.,4,Cancellation,positive,en
+622,Cigna,Cigna review: billing continued after cancellation. I would not recommend this. La résiliation a été compliquée.,1,Cancellation,negative,mixed
+623,MutuellePlus,MutuellePlus review: service was okay overall. It was fine in the end. Le service client a été lent.,3,Customer Service,neutral,mixed
+624,BlueCross,BlueCross review: reimbursement never arrived. The experience was frustrating.,1,Claims Processing,negative,en
+625,Aetna,Aetna review: great value. Overall I am satisfied.,4,Pricing,positive,en
+626,HealthFirst,HealthFirst review: very affordable. I would recommend this plan.,4,Pricing,positive,en
+627,HealthFirst,HealthFirst review: claim was denied. I am disappointed with this company.,2,Claims Processing,negative,en
+628,HealthFirst,HealthFirst review: great value. I would recommend this plan.,5,Pricing,positive,en
+629,MutuellePlus,MutuellePlus review: benefits are very good. Overall I am satisfied.,4,Coverage,positive,en
+630,BlueCross,BlueCross review: hidden fees. I am disappointed with this company.,1,Pricing,negative,en
+631,UnitedCare,UnitedCare review: coverage is excellent. This experience felt reliable. La couverture est correcte.,4,Coverage,positive,en
+632,Aetna,Aetna review: cancellation was impossible. The experience was frustrating.,1,Cancellation,negative,en
+633,UnitedCare,UnitedCare review: process was average. It was fine in the end.,3,Cancellation,neutral,en
+634,HealthFirst,"HealthFirst review: setup took some time but worked. Nothing amazing, nothing terrible.",3,Enrollment,neutral,en
+635,HealthFirst,HealthFirst review: good price for the coverage. Overall I am satisfied.,5,Pricing,positive,en
+636,BlueCross,BlueCross review: network was too small. I am disappointed with this company.,1,Coverage,negative,en
+637,Aetna,Aetna review: many things were not covered. I am disappointed with this company.,1,Coverage,negative,en
+638,BlueCross,BlueCross review: website kept failing during enrollment. I would not recommend this.,2,Enrollment,negative,en
+639,BlueCross,BlueCross review: great value. I would recommend this plan.,4,Pricing,positive,en
+640,Cigna,Cigna review: benefits are very good. This experience felt reliable. La couverture est correcte.,5,Coverage,positive,en
+641,Cigna,Cigna review: they made it very hard to cancel. I am disappointed with this company.,2,Cancellation,negative,en
+642,HealthFirst,HealthFirst review: coverage was limited. I would not recommend this.,2,Coverage,negative,en
+643,BlueCross,BlueCross review: friendly and responsive support. Overall I am satisfied. Le service client a été lent.,5,Customer Service,positive,mixed
+644,BlueCross,BlueCross review: agent fixed everything quickly. I would recommend this plan.,5,Customer Service,positive,en
+645,MutuellePlus,MutuellePlus review: great value. Overall I am satisfied.,4,Pricing,positive,en
+646,HealthFirst,HealthFirst review: almost everything I needed was covered. I would recommend this plan. La couverture est correcte.,5,Coverage,positive,en
+647,BlueCross,"BlueCross review: sign up was manageable. Nothing amazing, nothing terrible.",3,Enrollment,neutral,en
+648,UnitedCare,UnitedCare review: friendly and responsive support. I would recommend this plan.,5,Customer Service,positive,en
+649,UnitedCare,UnitedCare review: benefits are very good. I would recommend this plan.,4,Coverage,positive,en
+650,HealthFirst,HealthFirst review: support team was very helpful. I would recommend this plan.,5,Customer Service,positive,en

@@ -1,0 +1,11 @@
+cd C:\Users\rylan\Downloads\nlp_project2_submission
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+python .\src\01_clean_and_explore.py
+python .\src\02_topic_modeling.py
+python .\src\03_embeddings.py
+python .\src\04_supervised_models.py
+
+streamlit run .\app\app.py
